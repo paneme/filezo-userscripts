@@ -49,7 +49,7 @@ The script is a single dependency-free file:
 
 - `send-image-to-filezo.user.js` — the userscript.
 
-Tested with Tampermonkey and Violentmonkey on Chromium-based browsers. Issues and pull requests are welcome at https://github.com/paneme/filezo-userscripts/issues.
+Works with Tampermonkey and Violentmonkey on Chromium-based browsers. Issues and pull requests are welcome at https://github.com/paneme/filezo-userscripts/issues.
 
 ### License
 
